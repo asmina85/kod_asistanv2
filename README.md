@@ -1,2 +1,2 @@
 # kod_asistanv2
-!(asistan.png)
+![ekran çıktısı](asistan.png)
